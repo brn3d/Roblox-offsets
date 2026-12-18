@@ -6,7 +6,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-43c2aca1168645f1
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 04:26 18/12/2026 (GMT)
+/*  Dumped At       : 04:39 18/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -57,7 +57,7 @@ namespace Offsets {
          public const long Massless = 0x122;
          public const long Primitive = 0x178;
          public const long Reflectance = 0xf4;
-         public const long Shape = 0x1c0;
+         public const long Shape = 0x0;
          public const long Transparency = 0x118;
     }
 
@@ -95,7 +95,7 @@ namespace Offsets {
     }
 
     public static class CachedItem {
-         public const long FileMeshData = 0x28;
+         public const long FileMeshData = 0x40;
     }
 
     public static class Camera {
@@ -177,7 +177,7 @@ namespace Offsets {
     }
 
     public static class FakeDataModel {
-         public const long Pointer = 0x9c6fe30;
+         public const long Pointer = 0x9c92450;
          public const long RealDataModel = 0x1f8;
     }
 
@@ -205,11 +205,11 @@ namespace Offsets {
          public const long Position = 0x2a8;
          public const long RichText = 0x7d0;
          public const long Rotation = 0xd0;
-         public const long ScreenGui_Enabled = 0x37c;
+         public const long ScreenGui_Enabled = 0x40d;
          public const long Size = 0x2c8;
          public const long Text = 0xa38;
          public const long TextColor3 = 0xae8;
-         public const long Visible = 0x730;
+         public const long Visible = 0x685;
          public const long ZIndex = 0x33c;
     }
 
@@ -221,7 +221,7 @@ namespace Offsets {
          public const long AutoJumpEnabled = 0x1cc;
          public const long AutoRotate = 0x1cd;
          public const long AutomaticScalingEnabled = 0x1ce;
-         public const long BreakJointsOnDeath = 0x1d0;
+         public const long BreakJointsOnDeath = 0xcd;
          public const long CameraOffset = 0x110;
          public const long DisplayDistanceType = 0x174;
          public const long DisplayName = 0xa0;
@@ -280,7 +280,7 @@ namespace Offsets {
 
     public static class LRUNode {
          public const long AssetID = 0x10;
-         public const long CachedItem = 0x38;
+         public const long CachedItem = 0x40;
          public const long Next = 0x0;
     }
 
@@ -426,7 +426,7 @@ namespace Offsets {
     public static class Primitive {
          public const long AssemblyAngularVelocity = 0xec;
          public const long AssemblyLinearVelocity = 0xe0;
-         public const long Flags = 0xf79;
+         public const long Flags = 0x1501;
          public const long Material = 0x256;
          public const long Owner = 0x220;
          public const long Position = 0xd4;
@@ -467,8 +467,8 @@ namespace Offsets {
     }
 
     public static class RunService {
-         public const long HeartbeatFPS = 0xca;
-         public const long HeartbeatTask = 0xda430;
+         public const long HeartbeatFPS = 0xb6;
+         public const long HeartbeatTask = 0xde330;
     }
 
     public static class Script {
@@ -525,7 +525,7 @@ namespace Offsets {
     }
 
     public static class StatsItem {
-         public const long Value = 0x2e7d0;
+         public const long Value = 0x14c4;
     }
 
     public static class SunRaysEffect {

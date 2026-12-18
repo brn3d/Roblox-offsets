@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-43c2aca1168645f1
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 04:26 18/12/2026 (GMT)
+/*  Dumped At       : 04:39 18/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -58,7 +58,7 @@ namespace Offsets {
          inline constexpr uintptr_t Massless = 0x122;
          inline constexpr uintptr_t Primitive = 0x178;
          inline constexpr uintptr_t Reflectance = 0xf4;
-         inline constexpr uintptr_t Shape = 0x1c0;
+         inline constexpr uintptr_t Shape = 0x0;
          inline constexpr uintptr_t Transparency = 0x118;
     }
 
@@ -96,7 +96,7 @@ namespace Offsets {
     }
 
     namespace CachedItem {
-         inline constexpr uintptr_t FileMeshData = 0x28;
+         inline constexpr uintptr_t FileMeshData = 0x40;
     }
 
     namespace Camera {
@@ -178,7 +178,7 @@ namespace Offsets {
     }
 
     namespace FakeDataModel {
-         inline constexpr uintptr_t Pointer = 0x9c6fe30;
+         inline constexpr uintptr_t Pointer = 0x9c92450;
          inline constexpr uintptr_t RealDataModel = 0x1f8;
     }
 
@@ -206,11 +206,11 @@ namespace Offsets {
          inline constexpr uintptr_t Position = 0x2a8;
          inline constexpr uintptr_t RichText = 0x7d0;
          inline constexpr uintptr_t Rotation = 0xd0;
-         inline constexpr uintptr_t ScreenGui_Enabled = 0x37c;
+         inline constexpr uintptr_t ScreenGui_Enabled = 0x40d;
          inline constexpr uintptr_t Size = 0x2c8;
          inline constexpr uintptr_t Text = 0xa38;
          inline constexpr uintptr_t TextColor3 = 0xae8;
-         inline constexpr uintptr_t Visible = 0x730;
+         inline constexpr uintptr_t Visible = 0x685;
          inline constexpr uintptr_t ZIndex = 0x33c;
     }
 
@@ -222,7 +222,7 @@ namespace Offsets {
          inline constexpr uintptr_t AutoJumpEnabled = 0x1cc;
          inline constexpr uintptr_t AutoRotate = 0x1cd;
          inline constexpr uintptr_t AutomaticScalingEnabled = 0x1ce;
-         inline constexpr uintptr_t BreakJointsOnDeath = 0x1d0;
+         inline constexpr uintptr_t BreakJointsOnDeath = 0xcd;
          inline constexpr uintptr_t CameraOffset = 0x110;
          inline constexpr uintptr_t DisplayDistanceType = 0x174;
          inline constexpr uintptr_t DisplayName = 0xa0;
@@ -281,7 +281,7 @@ namespace Offsets {
 
     namespace LRUNode {
          inline constexpr uintptr_t AssetID = 0x10;
-         inline constexpr uintptr_t CachedItem = 0x38;
+         inline constexpr uintptr_t CachedItem = 0x40;
          inline constexpr uintptr_t Next = 0x0;
     }
 
@@ -427,7 +427,7 @@ namespace Offsets {
     namespace Primitive {
          inline constexpr uintptr_t AssemblyAngularVelocity = 0xec;
          inline constexpr uintptr_t AssemblyLinearVelocity = 0xe0;
-         inline constexpr uintptr_t Flags = 0xf79;
+         inline constexpr uintptr_t Flags = 0x1501;
          inline constexpr uintptr_t Material = 0x256;
          inline constexpr uintptr_t Owner = 0x220;
          inline constexpr uintptr_t Position = 0xd4;
@@ -468,8 +468,8 @@ namespace Offsets {
     }
 
     namespace RunService {
-         inline constexpr uintptr_t HeartbeatFPS = 0xca;
-         inline constexpr uintptr_t HeartbeatTask = 0xda430;
+         inline constexpr uintptr_t HeartbeatFPS = 0xb6;
+         inline constexpr uintptr_t HeartbeatTask = 0xde330;
     }
 
     namespace Script {
@@ -526,7 +526,7 @@ namespace Offsets {
     }
 
     namespace StatsItem {
-         inline constexpr uintptr_t Value = 0x2e7d0;
+         inline constexpr uintptr_t Value = 0x14c4;
     }
 
     namespace SunRaysEffect {

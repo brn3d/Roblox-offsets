@@ -3,7 +3,7 @@
     "Roblox Version": "version-43c2aca1168645f1",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "04:26 18/12/2026",
+    "Dumped At": "04:39 18/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -23,7 +23,7 @@
             "FakeDataModel": "0xaf0"
         },
         "FakeDataModel": {
-            "Pointer": "0x9c6fe30",
+            "Pointer": "0x9c92450",
             "RealDataModel": "0x1f8"
         },
         "RenderView": {
@@ -86,8 +86,8 @@
             "PrimitiveCount": "0x460"
         },
         "RunService": {
-            "HeartbeatTask": "0xda430",
-            "HeartbeatFPS": "0xca"
+            "HeartbeatTask": "0xde330",
+            "HeartbeatFPS": "0xb6"
         },
         "RenderJob": {
             "RenderView": "0x1e0",
@@ -247,7 +247,7 @@
             "PlatformStand": "0x1d5",
             "UseJumpPower": "0x1d9",
             "AutomaticScalingEnabled": "0x1ce",
-            "BreakJointsOnDeath": "0x1d0",
+            "BreakJointsOnDeath": "0xcd",
             "EvaluateStateMachine": "0x1d1",
             "RequiresNeck": "0x1d6",
             "AutoJumpEnabled": "0x1cc",
@@ -272,7 +272,7 @@
             "TurnSpeed": "0x218"
         },
         "StatsItem": {
-            "Value": "0x2e7d0"
+            "Value": "0x14c4"
         },
         "Tool": {
             "Tooltip": "0x460",
@@ -307,7 +307,7 @@
             "Primitive": "0x178",
             "Transparency": "0x118",
             "Color3": "0x11c",
-            "Shape": "0x1c0",
+            "Shape": "0x0",
             "Massless": "0x122",
             "CastShadow": "0x120",
             "Locked": "0x121",
@@ -319,7 +319,7 @@
             "Owner": "0x220",
             "Size": "0x1c4",
             "Rotation": "0xb0",
-            "Flags": "0xf79",
+            "Flags": "0x1501",
             "Material": "0x256",
             "AssemblyLinearVelocity": "0xe0",
             "AssemblyAngularVelocity": "0xec"
@@ -362,10 +362,10 @@
             "Icon": "0xb0"
         },
         "GuiObject": {
-            "ScreenGui_Enabled": "0x37c",
+            "ScreenGui_Enabled": "0x40d",
             "Position": "0x2a8",
             "Size": "0x2c8",
-            "Visible": "0x730",
+            "Visible": "0x685",
             "Image": "0x670",
             "Text": "0xa38",
             "RichText": "0x7d0",
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": "0x0",
             "AssetID": "0x10",
-            "CachedItem": "0x38"
+            "CachedItem": "0x40"
         },
         "CachedItem": {
-            "FileMeshData": "0x28"
+            "FileMeshData": "0x40"
         },
         "FileMeshData": {
             "AABBMin": "0x180",

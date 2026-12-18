@@ -3,7 +3,7 @@
     "Roblox Version": "version-43c2aca1168645f1",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "04:26 18/12/2026",
+    "Dumped At": "04:39 18/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -23,7 +23,7 @@
             "FakeDataModel": 2800
         },
         "FakeDataModel": {
-            "Pointer": 164036144,
+            "Pointer": 164176976,
             "RealDataModel": 504
         },
         "RenderView": {
@@ -86,8 +86,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 894000,
-            "HeartbeatFPS": 202
+            "HeartbeatTask": 910128,
+            "HeartbeatFPS": 182
         },
         "RenderJob": {
             "RenderView": 480,
@@ -247,7 +247,7 @@
             "PlatformStand": 469,
             "UseJumpPower": 473,
             "AutomaticScalingEnabled": 462,
-            "BreakJointsOnDeath": 464,
+            "BreakJointsOnDeath": 205,
             "EvaluateStateMachine": 465,
             "RequiresNeck": 470,
             "AutoJumpEnabled": 460,
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 190416
+            "Value": 5316
         },
         "Tool": {
             "Tooltip": 1120,
@@ -307,7 +307,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 448,
+            "Shape": 0,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 3961,
+            "Flags": 5377,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -362,10 +362,10 @@
             "Icon": 176
         },
         "GuiObject": {
-            "ScreenGui_Enabled": 892,
+            "ScreenGui_Enabled": 1037,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
+            "Visible": 1669,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 56
+            "CachedItem": 64
         },
         "CachedItem": {
-            "FileMeshData": 40
+            "FileMeshData": 64
         },
         "FileMeshData": {
             "AABBMin": 384,
