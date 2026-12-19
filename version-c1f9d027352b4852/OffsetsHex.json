@@ -3,7 +3,7 @@
     "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "01:19 19/12/2026",
+    "Dumped At": "01:22 19/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -86,8 +86,8 @@
             "PrimitiveCount": "0x460"
         },
         "RunService": {
-            "HeartbeatTask": "0x87c8",
-            "HeartbeatFPS": "0xc0"
+            "HeartbeatTask": "0x125470",
+            "HeartbeatFPS": "0xf2"
         },
         "RenderJob": {
             "RenderView": "0x1e0",
@@ -252,10 +252,10 @@
             "RequiresNeck": "0x1d6",
             "AutoJumpEnabled": "0x1cc",
             "AutoRotate": "0x1cd",
-            "IsWalking": "0x0",
+            "IsWalking": "0xa3e",
             "MoveToPoint": "0x158",
-            "MoveToPart": "0x0",
-            "WalkTimer": "0x0",
+            "MoveToPart": "0x100",
+            "WalkTimer": "0x862",
             "HumanoidState": "0x8a8",
             "HumanoidStateID": "0x20",
             "FloorMaterial": "0x178",
@@ -272,7 +272,7 @@
             "TurnSpeed": "0x218"
         },
         "StatsItem": {
-            "Value": "0xa2ca"
+            "Value": "0x26290"
         },
         "Tool": {
             "Tooltip": "0x460",
@@ -307,7 +307,7 @@
             "Primitive": "0x178",
             "Transparency": "0x118",
             "Color3": "0x11c",
-            "Shape": "0x0",
+            "Shape": "0x1c0",
             "Massless": "0x122",
             "CastShadow": "0x120",
             "Locked": "0x121",
@@ -319,7 +319,7 @@
             "Owner": "0x220",
             "Size": "0x1c4",
             "Rotation": "0xb0",
-            "Flags": "0xdc34",
+            "Flags": "0x22ecf3",
             "Material": "0x256",
             "AssemblyLinearVelocity": "0xe0",
             "AssemblyAngularVelocity": "0xec"
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": "0x0",
             "AssetID": "0x10",
-            "CachedItem": "0x40"
+            "CachedItem": "0x38"
         },
         "CachedItem": {
-            "FileMeshData": "0x40"
+            "FileMeshData": "0x28"
         },
         "FileMeshData": {
             "AABBMin": "0x180",

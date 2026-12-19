@@ -3,7 +3,7 @@
     "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "01:19 19/12/2026",
+    "Dumped At": "01:22 19/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -86,8 +86,8 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 34760,
-            "HeartbeatFPS": 192
+            "HeartbeatTask": 1201264,
+            "HeartbeatFPS": 242
         },
         "RenderJob": {
             "RenderView": 480,
@@ -252,10 +252,10 @@
             "RequiresNeck": 470,
             "AutoJumpEnabled": 460,
             "AutoRotate": 461,
-            "IsWalking": 0,
+            "IsWalking": 2622,
             "MoveToPoint": 344,
-            "MoveToPart": 0,
-            "WalkTimer": 0,
+            "MoveToPart": 256,
+            "WalkTimer": 2146,
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 41674
+            "Value": 156304
         },
         "Tool": {
             "Tooltip": 1120,
@@ -307,7 +307,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 0,
+            "Shape": 448,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 56372,
+            "Flags": 2288883,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 64
+            "CachedItem": 56
         },
         "CachedItem": {
-            "FileMeshData": 64
+            "FileMeshData": 40
         },
         "FileMeshData": {
             "AABBMin": 384,

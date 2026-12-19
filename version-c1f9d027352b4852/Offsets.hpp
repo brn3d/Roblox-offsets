@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-c1f9d027352b4852
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 01:19 19/12/2026 (GMT)
+/*  Dumped At       : 01:22 19/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -58,7 +58,7 @@ namespace Offsets {
          inline constexpr uintptr_t Massless = 0x122;
          inline constexpr uintptr_t Primitive = 0x178;
          inline constexpr uintptr_t Reflectance = 0xf4;
-         inline constexpr uintptr_t Shape = 0x0;
+         inline constexpr uintptr_t Shape = 0x1c0;
          inline constexpr uintptr_t Transparency = 0x118;
     }
 
@@ -96,7 +96,7 @@ namespace Offsets {
     }
 
     namespace CachedItem {
-         inline constexpr uintptr_t FileMeshData = 0x40;
+         inline constexpr uintptr_t FileMeshData = 0x28;
     }
 
     namespace Camera {
@@ -235,14 +235,14 @@ namespace Offsets {
          inline constexpr uintptr_t HumanoidRootPart = 0x460;
          inline constexpr uintptr_t HumanoidState = 0x8a8;
          inline constexpr uintptr_t HumanoidStateID = 0x20;
-         inline constexpr uintptr_t IsWalking = 0x0;
+         inline constexpr uintptr_t IsWalking = 0xa3e;
          inline constexpr uintptr_t Jump = 0x1d4;
          inline constexpr uintptr_t JumpHeight = 0x198;
          inline constexpr uintptr_t JumpPower = 0x19c;
          inline constexpr uintptr_t MaxHealth = 0x1a0;
          inline constexpr uintptr_t MaxSlopeAngle = 0x1a4;
          inline constexpr uintptr_t MoveDirection = 0x134;
-         inline constexpr uintptr_t MoveToPart = 0x0;
+         inline constexpr uintptr_t MoveToPart = 0x100;
          inline constexpr uintptr_t MoveToPoint = 0x158;
          inline constexpr uintptr_t NameDisplayDistance = 0x1a8;
          inline constexpr uintptr_t NameOcclusion = 0x1ac;
@@ -253,7 +253,7 @@ namespace Offsets {
          inline constexpr uintptr_t Sit = 0x1d6;
          inline constexpr uintptr_t TargetPoint = 0x140;
          inline constexpr uintptr_t UseJumpPower = 0x1d9;
-         inline constexpr uintptr_t WalkTimer = 0x0;
+         inline constexpr uintptr_t WalkTimer = 0x862;
          inline constexpr uintptr_t Walkspeed = 0x1c8;
          inline constexpr uintptr_t WalkspeedCheck = 0x39c;
     }
@@ -281,7 +281,7 @@ namespace Offsets {
 
     namespace LRUNode {
          inline constexpr uintptr_t AssetID = 0x10;
-         inline constexpr uintptr_t CachedItem = 0x40;
+         inline constexpr uintptr_t CachedItem = 0x38;
          inline constexpr uintptr_t Next = 0x0;
     }
 
@@ -427,7 +427,7 @@ namespace Offsets {
     namespace Primitive {
          inline constexpr uintptr_t AssemblyAngularVelocity = 0xec;
          inline constexpr uintptr_t AssemblyLinearVelocity = 0xe0;
-         inline constexpr uintptr_t Flags = 0xdc34;
+         inline constexpr uintptr_t Flags = 0x22ecf3;
          inline constexpr uintptr_t Material = 0x256;
          inline constexpr uintptr_t Owner = 0x220;
          inline constexpr uintptr_t Position = 0xd4;
@@ -468,8 +468,8 @@ namespace Offsets {
     }
 
     namespace RunService {
-         inline constexpr uintptr_t HeartbeatFPS = 0xc0;
-         inline constexpr uintptr_t HeartbeatTask = 0x87c8;
+         inline constexpr uintptr_t HeartbeatFPS = 0xf2;
+         inline constexpr uintptr_t HeartbeatTask = 0x125470;
     }
 
     namespace Script {
@@ -526,7 +526,7 @@ namespace Offsets {
     }
 
     namespace StatsItem {
-         inline constexpr uintptr_t Value = 0xa2ca;
+         inline constexpr uintptr_t Value = 0x26290;
     }
 
     namespace SunRaysEffect {
