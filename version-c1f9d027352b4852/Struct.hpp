@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-c1f9d027352b4852
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 21:43 18/12/2026 (GMT)
+/*  Dumped At       : 01:19 19/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -35,9 +35,9 @@ namespace Structs {
         bool Looped; // 0xcc
         char pad_3[0x2b];
         uintptr_t Animator; // 0xf8
-        char pad_4[0x16d];
-        bool IsPlaying; // 0x26d
-    }; // sizeof = 26e
+        char pad_4[0x968];
+        bool IsPlaying; // 0xa68
+    }; // sizeof = a69
 
     struct Animator {
         char pad_0[0x940];
@@ -122,9 +122,9 @@ namespace Structs {
     }; // sizeof = 30
 
     struct CachedItem {
-        char pad_0[0x28];
-        unknown FileMeshData; // 0x28
-    }; // sizeof = 28
+        char pad_0[0x40];
+        unknown FileMeshData; // 0x40
+    }; // sizeof = 40
 
     struct Camera {
         Vector3 Position; // 0x0
@@ -268,11 +268,11 @@ namespace Structs {
 
     struct GuiBase2D {
         float AbsoluteSize; // 0x0
-        char pad_0[0x63];
-        float AbsolutePosition; // 0x67
-        char pad_1[0x65];
+        char pad_0[0xcc];
         float AbsoluteRotation; // 0xd0
-    }; // sizeof = d4
+        char pad_1[0x20];
+        float AbsolutePosition; // 0xf4
+    }; // sizeof = f8
 
     struct GuiObject {
         char pad_0[0xd0];
@@ -293,9 +293,9 @@ namespace Structs {
         bool ScreenGui_Enabled; // 0x40d
         char pad_7[0x262];
         string Image; // 0x670
-        char pad_8[0x9d];
-        bool Visible; // 0x70d
-        char pad_9[0xc2];
+        char pad_8[0xc0];
+        bool Visible; // 0x730
+        char pad_9[0x9f];
         string RichText; // 0x7d0
         char pad_10[0x268];
         string Text; // 0xa38
@@ -309,63 +309,60 @@ namespace Structs {
     }; // sizeof = 100
 
     struct Humanoid {
+        bool IsWalking; // 0x0
+        float HipHeight; // 0x0
         double WalkTimer; // 0x0
-        char pad_0[0x18];
+        uintptr_t MoveToPart; // 0x0
+        char pad_0[0xb];
         int HumanoidStateID; // 0x20
         char pad_1[0x7c];
         string DisplayName; // 0xa0
         char pad_2[0x50];
         uintptr_t SeatPart; // 0xf0
-        char pad_3[0x8];
-        uintptr_t MoveToPart; // 0x100
-        char pad_4[0x8];
+        char pad_3[0x18];
         Vector3 CameraOffset; // 0x110
-        char pad_5[0x18];
+        char pad_4[0x18];
         Vector3 MoveDirection; // 0x134
         Vector3 TargetPoint; // 0x140
-        char pad_6[0xc];
+        char pad_5[0xc];
         Vector3 MoveToPoint; // 0x158
-        char pad_7[0x10];
+        char pad_6[0x10];
         int DisplayDistanceType; // 0x174
         int FloorMaterial; // 0x178
         float HealthDisplayDistance; // 0x17c
         int HealthDisplayType; // 0x180
         float Health; // 0x184
-        char pad_8[0x10];
+        char pad_7[0x10];
         float JumpHeight; // 0x198
         float JumpPower; // 0x19c
         float MaxHealth; // 0x1a0
         float MaxSlopeAngle; // 0x1a4
         float NameDisplayDistance; // 0x1a8
         int NameOcclusion; // 0x1ac
-        char pad_9[0x8];
+        char pad_8[0x8];
         int RigType; // 0x1b8
-        char pad_10[0xc];
+        char pad_9[0xc];
         float Walkspeed; // 0x1c8
         bool AutoJumpEnabled; // 0x1cc
         bool AutoRotate; // 0x1cd
         bool AutomaticScalingEnabled; // 0x1ce
-        char pad_11[0x1];
+        char pad_10[0x1];
         bool BreakJointsOnDeath; // 0x1d0
         bool EvaluateStateMachine; // 0x1d1
-        char pad_12[0x2];
+        char pad_11[0x2];
         bool Jump; // 0x1d4
         bool PlatformStand; // 0x1d5
         bool Sit; // 0x1d6
         bool RequiresNeck; // 0x1d6
-        char pad_13[0x1];
+        char pad_12[0x1];
         bool UseJumpPower; // 0x1d9
-        char pad_14[0x1c2];
+        char pad_13[0x1c2];
         float WalkspeedCheck; // 0x39c
-        char pad_15[0xc0];
+        char pad_14[0xc0];
         uintptr_t HumanoidRootPart; // 0x460
-        char pad_16[0x440];
+        char pad_15[0x440];
         int HumanoidState; // 0x8a8
-        char pad_17[0x192];
-        bool IsWalking; // 0xa3e
-        char pad_18[0x205];
-        float HipHeight; // 0xc44
-    }; // sizeof = c48
+    }; // sizeof = 8ac
 
     struct Instance {
         uintptr_t Name; // 0x0
@@ -397,9 +394,9 @@ namespace Structs {
         unknown Next; // 0x0
         char pad_0[0x10];
         unknown AssetID; // 0x10
-        char pad_1[0x28];
-        unknown CachedItem; // 0x38
-    }; // sizeof = 38
+        char pad_1[0x30];
+        unknown CachedItem; // 0x40
+    }; // sizeof = 40
 
     struct Lighting {
         char pad_0[0xb0];
@@ -628,9 +625,9 @@ namespace Structs {
         uintptr_t Owner; // 0x220
         char pad_4[0x2e];
         unsigned short Material; // 0x256
-        char pad_5[0x1102];
-        BYTE Flags; // 0x1358
-    }; // sizeof = 1359
+        char pad_5[0xd9de];
+        BYTE Flags; // 0xdc34
+    }; // sizeof = dc35
 
     struct PrimitiveFlags {
         char pad_0[0x2];
@@ -675,11 +672,11 @@ namespace Structs {
     }; // sizeof = 12
 
     struct RunService {
-        char pad_0[0xf2];
-        double HeartbeatFPS; // 0xf2
-        char pad_1[0x125376];
-        uintptr_t HeartbeatTask; // 0x125470
-    }; // sizeof = 125478
+        char pad_0[0xc0];
+        double HeartbeatFPS; // 0xc0
+        char pad_1[0x8700];
+        uintptr_t HeartbeatTask; // 0x87c8
+    }; // sizeof = 87d0
 
     struct Script {
         uintptr_t ByteCode; // 0x0
@@ -758,9 +755,9 @@ namespace Structs {
     }; // sizeof = e0
 
     struct StatsItem {
-        char pad_0[0xe3c1];
-        double Value; // 0xe3c1
-    }; // sizeof = e3c9
+        char pad_0[0xa2ca];
+        double Value; // 0xa2ca
+    }; // sizeof = a2d2
 
     struct SunRaysEffect {
         char pad_0[0x98];
@@ -830,15 +827,13 @@ namespace Structs {
     struct Tool {
         char pad_0[0x358];
         string TextureId; // 0x358
-        char pad_1[0x4d];
-        bool ManualActivationOnly; // 0x3a5
-        char pad_2[0xba];
+        char pad_1[0x108];
         string Tooltip; // 0x460
-        char pad_3[0x44];
+        char pad_2[0x44];
         Vector3 Grip; // 0x4a4
         bool CanBeDropped; // 0x4b0
         bool Enabled; // 0x4b1
-        char pad_4[0x1];
+        bool ManualActivationOnly; // 0x4b2
         bool RequiresHandle; // 0x4b3
     }; // sizeof = 4b4
 

@@ -6,7 +6,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-c1f9d027352b4852
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 21:43 18/12/2026 (GMT)
+/*  Dumped At       : 01:19 19/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -27,7 +27,7 @@ namespace Offsets {
     public static class AnimationTrack {
          public const long Animation = 0xa0;
          public const long Animator = 0xf8;
-         public const long IsPlaying = 0x26d;
+         public const long IsPlaying = 0xa68;
          public const long Looped = 0xcc;
          public const long Speed = 0xbc;
          public const long TimePosition = 0xc0;
@@ -95,7 +95,7 @@ namespace Offsets {
     }
 
     public static class CachedItem {
-         public const long FileMeshData = 0x28;
+         public const long FileMeshData = 0x40;
     }
 
     public static class Camera {
@@ -191,7 +191,7 @@ namespace Offsets {
     }
 
     public static class GuiBase2D {
-         public const long AbsolutePosition = 0x67;
+         public const long AbsolutePosition = 0xf4;
          public const long AbsoluteRotation = 0xd0;
          public const long AbsoluteSize = 0x0;
     }
@@ -209,7 +209,7 @@ namespace Offsets {
          public const long Size = 0x2c8;
          public const long Text = 0xa38;
          public const long TextColor3 = 0xae8;
-         public const long Visible = 0x70d;
+         public const long Visible = 0x730;
          public const long ZIndex = 0x33c;
     }
 
@@ -230,18 +230,18 @@ namespace Offsets {
          public const long Health = 0x184;
          public const long HealthDisplayDistance = 0x17c;
          public const long HealthDisplayType = 0x180;
-         public const long HipHeight = 0xc44;
+         public const long HipHeight = 0x0;
          public const long HumanoidRootPart = 0x460;
          public const long HumanoidState = 0x8a8;
          public const long HumanoidStateID = 0x20;
-         public const long IsWalking = 0xa3e;
+         public const long IsWalking = 0x0;
          public const long Jump = 0x1d4;
          public const long JumpHeight = 0x198;
          public const long JumpPower = 0x19c;
          public const long MaxHealth = 0x1a0;
          public const long MaxSlopeAngle = 0x1a4;
          public const long MoveDirection = 0x134;
-         public const long MoveToPart = 0x100;
+         public const long MoveToPart = 0x0;
          public const long MoveToPoint = 0x158;
          public const long NameDisplayDistance = 0x1a8;
          public const long NameOcclusion = 0x1ac;
@@ -280,7 +280,7 @@ namespace Offsets {
 
     public static class LRUNode {
          public const long AssetID = 0x10;
-         public const long CachedItem = 0x38;
+         public const long CachedItem = 0x40;
          public const long Next = 0x0;
     }
 
@@ -426,7 +426,7 @@ namespace Offsets {
     public static class Primitive {
          public const long AssemblyAngularVelocity = 0xec;
          public const long AssemblyLinearVelocity = 0xe0;
-         public const long Flags = 0x1358;
+         public const long Flags = 0xdc34;
          public const long Material = 0x256;
          public const long Owner = 0x220;
          public const long Position = 0xd4;
@@ -467,8 +467,8 @@ namespace Offsets {
     }
 
     public static class RunService {
-         public const long HeartbeatFPS = 0xf2;
-         public const long HeartbeatTask = 0x125470;
+         public const long HeartbeatFPS = 0xc0;
+         public const long HeartbeatTask = 0x87c8;
     }
 
     public static class Script {
@@ -525,7 +525,7 @@ namespace Offsets {
     }
 
     public static class StatsItem {
-         public const long Value = 0xe3c1;
+         public const long Value = 0xa2ca;
     }
 
     public static class SunRaysEffect {
@@ -577,7 +577,7 @@ namespace Offsets {
          public const long CanBeDropped = 0x4b0;
          public const long Enabled = 0x4b1;
          public const long Grip = 0x4a4;
-         public const long ManualActivationOnly = 0x3a5;
+         public const long ManualActivationOnly = 0x4b2;
          public const long RequiresHandle = 0x4b3;
          public const long TextureId = 0x358;
          public const long Tooltip = 0x460;

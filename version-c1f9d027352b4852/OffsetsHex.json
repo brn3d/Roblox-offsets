@@ -3,7 +3,7 @@
     "Roblox Version": "version-c1f9d027352b4852",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "21:43 18/12/2026",
+    "Dumped At": "01:19 19/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -86,8 +86,8 @@
             "PrimitiveCount": "0x460"
         },
         "RunService": {
-            "HeartbeatTask": "0x125470",
-            "HeartbeatFPS": "0xf2"
+            "HeartbeatTask": "0x87c8",
+            "HeartbeatFPS": "0xc0"
         },
         "RenderJob": {
             "RenderView": "0x1e0",
@@ -229,7 +229,7 @@
             "WalkspeedCheck": "0x39c",
             "JumpPower": "0x19c",
             "JumpHeight": "0x198",
-            "HipHeight": "0xc44",
+            "HipHeight": "0x0",
             "MaxSlopeAngle": "0x1a4",
             "SeatPart": "0xf0",
             "HumanoidRootPart": "0x460",
@@ -252,9 +252,9 @@
             "RequiresNeck": "0x1d6",
             "AutoJumpEnabled": "0x1cc",
             "AutoRotate": "0x1cd",
-            "IsWalking": "0xa3e",
+            "IsWalking": "0x0",
             "MoveToPoint": "0x158",
-            "MoveToPart": "0x100",
+            "MoveToPart": "0x0",
             "WalkTimer": "0x0",
             "HumanoidState": "0x8a8",
             "HumanoidStateID": "0x20",
@@ -272,7 +272,7 @@
             "TurnSpeed": "0x218"
         },
         "StatsItem": {
-            "Value": "0xe3c1"
+            "Value": "0xa2ca"
         },
         "Tool": {
             "Tooltip": "0x460",
@@ -280,7 +280,7 @@
             "Grip": "0x4a4",
             "Enabled": "0x4b1",
             "CanBeDropped": "0x4b0",
-            "ManualActivationOnly": "0x3a5",
+            "ManualActivationOnly": "0x4b2",
             "RequiresHandle": "0x4b3"
         },
         "Clothing": {
@@ -319,7 +319,7 @@
             "Owner": "0x220",
             "Size": "0x1c4",
             "Rotation": "0xb0",
-            "Flags": "0x1358",
+            "Flags": "0xdc34",
             "Material": "0x256",
             "AssemblyLinearVelocity": "0xe0",
             "AssemblyAngularVelocity": "0xec"
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": "0x40d",
             "Position": "0x2a8",
             "Size": "0x2c8",
-            "Visible": "0x70d",
+            "Visible": "0x730",
             "Image": "0x670",
             "Text": "0xa38",
             "RichText": "0x7d0",
@@ -379,7 +379,7 @@
         },
         "GuiBase2D": {
             "AbsoluteSize": "0x0",
-            "AbsolutePosition": "0x67",
+            "AbsolutePosition": "0xf4",
             "AbsoluteRotation": "0xd0"
         },
         "UserInputService": {
@@ -504,7 +504,7 @@
             "Speed": "0xbc",
             "TimePosition": "0xc0",
             "Looped": "0xcc",
-            "IsPlaying": "0x26d"
+            "IsPlaying": "0xa68"
         },
         "Animator": {
             "ActiveAnimations": "0x940"
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": "0x0",
             "AssetID": "0x10",
-            "CachedItem": "0x38"
+            "CachedItem": "0x40"
         },
         "CachedItem": {
-            "FileMeshData": "0x28"
+            "FileMeshData": "0x40"
         },
         "FileMeshData": {
             "AABBMin": "0x180",
