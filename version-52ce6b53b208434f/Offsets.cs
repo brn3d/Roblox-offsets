@@ -6,7 +6,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-52ce6b53b208434f
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 00:46 28/12/2026 (GMT)
+/*  Dumped At       : 02:01 28/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -27,7 +27,7 @@ namespace Offsets {
     public static class AnimationTrack {
          public const long Animation = 0xa0;
          public const long Animator = 0xf8;
-         public const long IsPlaying = 0xa68;
+         public const long IsPlaying = 0x4d5;
          public const long Looped = 0xcc;
          public const long Speed = 0xbc;
          public const long TimePosition = 0xc0;
@@ -57,7 +57,7 @@ namespace Offsets {
          public const long Massless = 0x122;
          public const long Primitive = 0x178;
          public const long Reflectance = 0xf4;
-         public const long Shape = 0x1c0;
+         public const long Shape = 0x0;
          public const long Transparency = 0x118;
     }
 
@@ -95,7 +95,7 @@ namespace Offsets {
     }
 
     public static class CachedItem {
-         public const long FileMeshData = 0x28;
+         public const long FileMeshData = 0x40;
     }
 
     public static class Camera {
@@ -209,7 +209,7 @@ namespace Offsets {
          public const long Size = 0x2c8;
          public const long Text = 0xa38;
          public const long TextColor3 = 0xae8;
-         public const long Visible = 0x730;
+         public const long Visible = 0x0;
          public const long ZIndex = 0x33c;
     }
 
@@ -250,7 +250,7 @@ namespace Offsets {
          public const long RigType = 0x1b8;
          public const long SeatPart = 0xf0;
          public const long Sit = 0x1d6;
-         public const long TargetPoint = 0x0;
+         public const long TargetPoint = 0x140;
          public const long UseJumpPower = 0x1d9;
          public const long WalkTimer = 0x0;
          public const long Walkspeed = 0x1c8;
@@ -280,7 +280,7 @@ namespace Offsets {
 
     public static class LRUNode {
          public const long AssetID = 0x10;
-         public const long CachedItem = 0x38;
+         public const long CachedItem = 0x40;
          public const long Next = 0x0;
     }
 
@@ -426,7 +426,7 @@ namespace Offsets {
     public static class Primitive {
          public const long AssemblyAngularVelocity = 0xec;
          public const long AssemblyLinearVelocity = 0xe0;
-         public const long Flags = 0x340b;
+         public const long Flags = 0x98b;
          public const long Material = 0x256;
          public const long Owner = 0x220;
          public const long Position = 0xd4;
@@ -468,7 +468,7 @@ namespace Offsets {
 
     public static class RunService {
          public const long HeartbeatFPS = 0xc0;
-         public const long HeartbeatTask = 0x87c8;
+         public const long HeartbeatTask = 0x8ac8;
     }
 
     public static class Script {
@@ -525,7 +525,7 @@ namespace Offsets {
     }
 
     public static class StatsItem {
-         public const long Value = 0x11005;
+         public const long Value = 0x5f8;
     }
 
     public static class SunRaysEffect {

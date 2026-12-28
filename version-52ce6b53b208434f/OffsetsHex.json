@@ -3,7 +3,7 @@
     "Roblox Version": "version-52ce6b53b208434f",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "00:46 28/12/2026",
+    "Dumped At": "02:01 28/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -86,7 +86,7 @@
             "PrimitiveCount": "0x460"
         },
         "RunService": {
-            "HeartbeatTask": "0x87c8",
+            "HeartbeatTask": "0x8ac8",
             "HeartbeatFPS": "0xc0"
         },
         "RenderJob": {
@@ -259,7 +259,7 @@
             "HumanoidState": "0x8a8",
             "HumanoidStateID": "0x20",
             "FloorMaterial": "0x178",
-            "TargetPoint": "0x0"
+            "TargetPoint": "0x140"
         },
         "Seat": {
             "Occupant": "0x200"
@@ -272,7 +272,7 @@
             "TurnSpeed": "0x218"
         },
         "StatsItem": {
-            "Value": "0x11005"
+            "Value": "0x5f8"
         },
         "Tool": {
             "Tooltip": "0x460",
@@ -307,7 +307,7 @@
             "Primitive": "0x178",
             "Transparency": "0x118",
             "Color3": "0x11c",
-            "Shape": "0x1c0",
+            "Shape": "0x0",
             "Massless": "0x122",
             "CastShadow": "0x120",
             "Locked": "0x121",
@@ -319,7 +319,7 @@
             "Owner": "0x220",
             "Size": "0x1c4",
             "Rotation": "0xb0",
-            "Flags": "0x340b",
+            "Flags": "0x98b",
             "Material": "0x256",
             "AssemblyLinearVelocity": "0xe0",
             "AssemblyAngularVelocity": "0xec"
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": "0x40d",
             "Position": "0x2a8",
             "Size": "0x2c8",
-            "Visible": "0x730",
+            "Visible": "0x0",
             "Image": "0x670",
             "Text": "0xa38",
             "RichText": "0x7d0",
@@ -504,7 +504,7 @@
             "Speed": "0xbc",
             "TimePosition": "0xc0",
             "Looped": "0xcc",
-            "IsPlaying": "0xa68"
+            "IsPlaying": "0x4d5"
         },
         "Animator": {
             "ActiveAnimations": "0x940"
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": "0x0",
             "AssetID": "0x10",
-            "CachedItem": "0x38"
+            "CachedItem": "0x40"
         },
         "CachedItem": {
-            "FileMeshData": "0x28"
+            "FileMeshData": "0x40"
         },
         "FileMeshData": {
             "AABBMin": "0x180",

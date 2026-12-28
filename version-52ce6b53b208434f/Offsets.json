@@ -3,7 +3,7 @@
     "Roblox Version": "version-52ce6b53b208434f",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "00:46 28/12/2026",
+    "Dumped At": "02:01 28/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -86,7 +86,7 @@
             "PrimitiveCount": 1120
         },
         "RunService": {
-            "HeartbeatTask": 34760,
+            "HeartbeatTask": 35528,
             "HeartbeatFPS": 192
         },
         "RenderJob": {
@@ -259,7 +259,7 @@
             "HumanoidState": 2216,
             "HumanoidStateID": 32,
             "FloorMaterial": 376,
-            "TargetPoint": 0
+            "TargetPoint": 320
         },
         "Seat": {
             "Occupant": 512
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 69637
+            "Value": 1528
         },
         "Tool": {
             "Tooltip": 1120,
@@ -307,7 +307,7 @@
             "Primitive": 376,
             "Transparency": 280,
             "Color3": 284,
-            "Shape": 448,
+            "Shape": 0,
             "Massless": 290,
             "CastShadow": 288,
             "Locked": 289,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 13323,
+            "Flags": 2443,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 1037,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
+            "Visible": 0,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -504,7 +504,7 @@
             "Speed": 188,
             "TimePosition": 192,
             "Looped": 204,
-            "IsPlaying": 2664
+            "IsPlaying": 1237
         },
         "Animator": {
             "ActiveAnimations": 2368
@@ -535,10 +535,10 @@
         "LRUNode": {
             "Next": 0,
             "AssetID": 16,
-            "CachedItem": 56
+            "CachedItem": 64
         },
         "CachedItem": {
-            "FileMeshData": 40
+            "FileMeshData": 64
         },
         "FileMeshData": {
             "AABBMin": 384,

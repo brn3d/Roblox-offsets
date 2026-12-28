@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-52ce6b53b208434f
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 00:46 28/12/2026 (GMT)
+/*  Dumped At       : 02:01 28/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -35,9 +35,9 @@ namespace Structs {
         bool Looped; // 0xcc
         char pad_3[0x2b];
         uintptr_t Animator; // 0xf8
-        char pad_4[0x968];
-        bool IsPlaying; // 0xa68
-    }; // sizeof = a69
+        char pad_4[0x3d5];
+        bool IsPlaying; // 0x4d5
+    }; // sizeof = 4d6
 
     struct Animator {
         char pad_0[0x940];
@@ -62,7 +62,8 @@ namespace Structs {
     }; // sizeof = b8
 
     struct BasePart {
-        char pad_0[0xf4];
+        int Shape; // 0x0
+        char pad_0[0xf0];
         float Reflectance; // 0xf4
         char pad_1[0x20];
         float Transparency; // 0x118
@@ -73,9 +74,7 @@ namespace Structs {
         bool Massless; // 0x122
         char pad_3[0x55];
         uintptr_t Primitive; // 0x178
-        char pad_4[0x40];
-        int Shape; // 0x1c0
-    }; // sizeof = 1c4
+    }; // sizeof = 180
 
     struct Beam {
         char pad_0[0x128];
@@ -123,9 +122,9 @@ namespace Structs {
     }; // sizeof = 30
 
     struct CachedItem {
-        char pad_0[0x28];
-        unknown FileMeshData; // 0x28
-    }; // sizeof = 28
+        char pad_0[0x40];
+        unknown FileMeshData; // 0x40
+    }; // sizeof = 40
 
     struct Camera {
         Vector3 Position; // 0x0
@@ -276,7 +275,8 @@ namespace Structs {
     }; // sizeof = f8
 
     struct GuiObject {
-        char pad_0[0xd0];
+        bool Visible; // 0x0
+        char pad_0[0xcf];
         float Rotation; // 0xd0
         char pad_1[0x1d4];
         UDim2 Position; // 0x2a8
@@ -294,13 +294,11 @@ namespace Structs {
         bool ScreenGui_Enabled; // 0x40d
         char pad_7[0x262];
         string Image; // 0x670
-        char pad_8[0xc0];
-        bool Visible; // 0x730
-        char pad_9[0x9f];
+        char pad_8[0x160];
         string RichText; // 0x7d0
-        char pad_10[0x268];
+        char pad_9[0x268];
         string Text; // 0xa38
-        char pad_11[0xb0];
+        char pad_10[0xb0];
         Color3 TextColor3; // 0xae8
     }; // sizeof = ae8
 
@@ -310,10 +308,9 @@ namespace Structs {
     }; // sizeof = 100
 
     struct Humanoid {
-        Vector3 TargetPoint; // 0x0
         float HipHeight; // 0x0
         double WalkTimer; // 0x0
-        char pad_0[0x8];
+        char pad_0[0x14];
         int HumanoidStateID; // 0x20
         char pad_1[0x7c];
         string DisplayName; // 0xa0
@@ -325,7 +322,8 @@ namespace Structs {
         Vector3 CameraOffset; // 0x110
         char pad_5[0x18];
         Vector3 MoveDirection; // 0x134
-        char pad_6[0x18];
+        Vector3 TargetPoint; // 0x140
+        char pad_6[0xc];
         Vector3 MoveToPoint; // 0x158
         char pad_7[0x10];
         int DisplayDistanceType; // 0x174
@@ -397,9 +395,9 @@ namespace Structs {
         unknown Next; // 0x0
         char pad_0[0x10];
         unknown AssetID; // 0x10
-        char pad_1[0x28];
-        unknown CachedItem; // 0x38
-    }; // sizeof = 38
+        char pad_1[0x30];
+        unknown CachedItem; // 0x40
+    }; // sizeof = 40
 
     struct Lighting {
         char pad_0[0xb0];
@@ -628,9 +626,9 @@ namespace Structs {
         uintptr_t Owner; // 0x220
         char pad_4[0x2e];
         unsigned short Material; // 0x256
-        char pad_5[0x31b5];
-        BYTE Flags; // 0x340b
-    }; // sizeof = 340c
+        char pad_5[0x735];
+        BYTE Flags; // 0x98b
+    }; // sizeof = 98c
 
     struct PrimitiveFlags {
         char pad_0[0x2];
@@ -677,9 +675,9 @@ namespace Structs {
     struct RunService {
         char pad_0[0xc0];
         double HeartbeatFPS; // 0xc0
-        char pad_1[0x8700];
-        uintptr_t HeartbeatTask; // 0x87c8
-    }; // sizeof = 87d0
+        char pad_1[0x8a00];
+        uintptr_t HeartbeatTask; // 0x8ac8
+    }; // sizeof = 8ad0
 
     struct Script {
         uintptr_t ByteCode; // 0x0
@@ -758,9 +756,9 @@ namespace Structs {
     }; // sizeof = e0
 
     struct StatsItem {
-        char pad_0[0x11005];
-        double Value; // 0x11005
-    }; // sizeof = 1100d
+        char pad_0[0x5f8];
+        double Value; // 0x5f8
+    }; // sizeof = 600
 
     struct SunRaysEffect {
         char pad_0[0x98];
