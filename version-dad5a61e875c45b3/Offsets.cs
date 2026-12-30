@@ -6,7 +6,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-dad5a61e875c45b3
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 18:45 29/12/2026 (GMT)
+/*  Dumped At       : 18:52 29/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -209,7 +209,7 @@ namespace Offsets {
          public const long Size = 0x2c8;
          public const long Text = 0xa38;
          public const long TextColor3 = 0xae8;
-         public const long Visible = 0x730;
+         public const long Visible = 0x81c;
          public const long ZIndex = 0x33c;
     }
 
@@ -426,7 +426,7 @@ namespace Offsets {
     public static class Primitive {
          public const long AssemblyAngularVelocity = 0xec;
          public const long AssemblyLinearVelocity = 0xe0;
-         public const long Flags = 0x142b;
+         public const long Flags = 0x125a;
          public const long Material = 0x256;
          public const long Owner = 0x220;
          public const long Position = 0xd4;
@@ -486,7 +486,7 @@ namespace Offsets {
     }
 
     public static class Sky {
-         public const long MoonAngularSize = 0x22c;
+         public const long MoonAngularSize = 0xd8;
          public const long MoonTextureId = 0xb0;
          public const long SkyboxBk = 0xe0;
          public const long SkyboxDn = 0x110;
@@ -525,7 +525,7 @@ namespace Offsets {
     }
 
     public static class StatsItem {
-         public const long Value = 0x8a2;
+         public const long Value = 0x10079;
     }
 
     public static class SunRaysEffect {
@@ -619,7 +619,7 @@ namespace Offsets {
 
     public static class Workspace {
          public const long CurrentCamera = 0x4d0;
-         public const long DistributedGameTime = 0x4e2;
+         public const long DistributedGameTime = 0x4f0;
          public const long ReadOnlyGravity = 0xa28;
          public const long World = 0x430;
     }

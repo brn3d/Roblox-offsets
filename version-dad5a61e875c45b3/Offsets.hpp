@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-dad5a61e875c45b3
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 18:45 29/12/2026 (GMT)
+/*  Dumped At       : 18:52 29/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -210,7 +210,7 @@ namespace Offsets {
          inline constexpr uintptr_t Size = 0x2c8;
          inline constexpr uintptr_t Text = 0xa38;
          inline constexpr uintptr_t TextColor3 = 0xae8;
-         inline constexpr uintptr_t Visible = 0x730;
+         inline constexpr uintptr_t Visible = 0x81c;
          inline constexpr uintptr_t ZIndex = 0x33c;
     }
 
@@ -427,7 +427,7 @@ namespace Offsets {
     namespace Primitive {
          inline constexpr uintptr_t AssemblyAngularVelocity = 0xec;
          inline constexpr uintptr_t AssemblyLinearVelocity = 0xe0;
-         inline constexpr uintptr_t Flags = 0x142b;
+         inline constexpr uintptr_t Flags = 0x125a;
          inline constexpr uintptr_t Material = 0x256;
          inline constexpr uintptr_t Owner = 0x220;
          inline constexpr uintptr_t Position = 0xd4;
@@ -487,7 +487,7 @@ namespace Offsets {
     }
 
     namespace Sky {
-         inline constexpr uintptr_t MoonAngularSize = 0x22c;
+         inline constexpr uintptr_t MoonAngularSize = 0xd8;
          inline constexpr uintptr_t MoonTextureId = 0xb0;
          inline constexpr uintptr_t SkyboxBk = 0xe0;
          inline constexpr uintptr_t SkyboxDn = 0x110;
@@ -526,7 +526,7 @@ namespace Offsets {
     }
 
     namespace StatsItem {
-         inline constexpr uintptr_t Value = 0x8a2;
+         inline constexpr uintptr_t Value = 0x10079;
     }
 
     namespace SunRaysEffect {
@@ -620,7 +620,7 @@ namespace Offsets {
 
     namespace Workspace {
          inline constexpr uintptr_t CurrentCamera = 0x4d0;
-         inline constexpr uintptr_t DistributedGameTime = 0x4e2;
+         inline constexpr uintptr_t DistributedGameTime = 0x4f0;
          inline constexpr uintptr_t ReadOnlyGravity = 0xa28;
          inline constexpr uintptr_t World = 0x430;
     }

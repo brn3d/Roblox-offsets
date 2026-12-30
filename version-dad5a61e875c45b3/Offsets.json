@@ -3,7 +3,7 @@
     "Roblox Version": "version-dad5a61e875c45b3",
     "Dumper Version": "2.2.5",
     "Dumped With": "RbxDumperV2",
-    "Dumped At": "18:45 29/12/2026",
+    "Dumped At": "18:52 29/12/2026",
     "Source Code": "https://git.imtheo.lol/theo/RbxDumperV2",
     "Discord": "https://offsets.imtheo.lol/discord",
     "Total Offsets": 394,
@@ -97,7 +97,7 @@
         "Workspace": {
             "World": 1072,
             "ReadOnlyGravity": 2600,
-            "DistributedGameTime": 1250,
+            "DistributedGameTime": 1264,
             "CurrentCamera": 1232
         },
         "World": {
@@ -272,7 +272,7 @@
             "TurnSpeed": 536
         },
         "StatsItem": {
-            "Value": 2210
+            "Value": 65657
         },
         "Tool": {
             "Tooltip": 1120,
@@ -319,7 +319,7 @@
             "Owner": 544,
             "Size": 452,
             "Rotation": 176,
-            "Flags": 5163,
+            "Flags": 4698,
             "Material": 598,
             "AssemblyLinearVelocity": 224,
             "AssemblyAngularVelocity": 236
@@ -365,7 +365,7 @@
             "ScreenGui_Enabled": 1037,
             "Position": 680,
             "Size": 712,
-            "Visible": 1840,
+            "Visible": 2076,
             "Image": 1648,
             "Text": 2616,
             "RichText": 2000,
@@ -425,7 +425,7 @@
             "SkyboxRt": 416,
             "SkyboxUp": 464,
             "SunAngularSize": 548,
-            "MoonAngularSize": 556,
+            "MoonAngularSize": 216,
             "SunTextureId": 512,
             "MoonTextureId": 176,
             "SkyboxOrientation": 544,

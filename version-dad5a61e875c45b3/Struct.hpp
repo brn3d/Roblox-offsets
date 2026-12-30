@@ -7,7 +7,7 @@
 /*  Source code     : https://git.imtheo.lol/theo/RbxDumperV2   
 /*  Roblox Version  : version-dad5a61e875c45b3
 /*  Dumper Version  : 2.2.5
-/*  Dumped At       : 18:45 29/12/2026 (GMT)
+/*  Dumped At       : 18:52 29/12/2026 (GMT)
 /*  Total Offsets   : 394
 /* -------------------------------------------------------------
 /*  Join the discord!                                           
@@ -294,11 +294,11 @@ namespace Structs {
         bool ScreenGui_Enabled; // 0x40d
         char pad_7[0x262];
         string Image; // 0x670
-        char pad_8[0xc0];
-        bool Visible; // 0x730
-        char pad_9[0x9f];
+        char pad_8[0x160];
         string RichText; // 0x7d0
-        char pad_10[0x268];
+        char pad_9[0x4c];
+        bool Visible; // 0x81c
+        char pad_10[0x21b];
         string Text; // 0xa38
         char pad_11[0xb0];
         Color3 TextColor3; // 0xae8
@@ -628,9 +628,9 @@ namespace Structs {
         uintptr_t Owner; // 0x220
         char pad_4[0x2e];
         unsigned short Material; // 0x256
-        char pad_5[0x11d5];
-        BYTE Flags; // 0x142b
-    }; // sizeof = 142c
+        char pad_5[0x1004];
+        BYTE Flags; // 0x125a
+    }; // sizeof = 125b
 
     struct PrimitiveFlags {
         char pad_0[0x2];
@@ -701,26 +701,27 @@ namespace Structs {
     struct Sky {
         char pad_0[0xb0];
         string MoonTextureId; // 0xb0
-        char pad_1[0x30];
+        char pad_1[0x28];
+        float MoonAngularSize; // 0xd8
+        char pad_2[0x4];
         string SkyboxBk; // 0xe0
-        char pad_2[0x30];
-        string SkyboxDn; // 0x110
         char pad_3[0x30];
-        string SkyboxFt; // 0x140
+        string SkyboxDn; // 0x110
         char pad_4[0x30];
-        string SkyboxLf; // 0x170
+        string SkyboxFt; // 0x140
         char pad_5[0x30];
-        string SkyboxRt; // 0x1a0
+        string SkyboxLf; // 0x170
         char pad_6[0x30];
-        string SkyboxUp; // 0x1d0
+        string SkyboxRt; // 0x1a0
         char pad_7[0x30];
+        string SkyboxUp; // 0x1d0
+        char pad_8[0x30];
         string SunTextureId; // 0x200
-        char pad_8[0x20];
+        char pad_9[0x20];
         Vector3 SkyboxOrientation; // 0x220
         float SunAngularSize; // 0x224
-        float MoonAngularSize; // 0x22c
         int StarCount; // 0x230
-    }; // sizeof = 238
+    }; // sizeof = 234
 
     struct Sound {
         char pad_0[0xb0];
@@ -758,9 +759,9 @@ namespace Structs {
     }; // sizeof = e0
 
     struct StatsItem {
-        char pad_0[0x8a2];
-        double Value; // 0x8a2
-    }; // sizeof = 8aa
+        char pad_0[0x10079];
+        double Value; // 0x10079
+    }; // sizeof = 10081
 
     struct SunRaysEffect {
         char pad_0[0x98];
@@ -891,9 +892,9 @@ namespace Structs {
         uintptr_t World; // 0x430
         char pad_1[0x98];
         uintptr_t CurrentCamera; // 0x4d0
-        char pad_2[0xa];
-        double DistributedGameTime; // 0x4e2
-        char pad_3[0x53e];
+        char pad_2[0x18];
+        double DistributedGameTime; // 0x4f0
+        char pad_3[0x530];
         float ReadOnlyGravity; // 0xa28
     }; // sizeof = a2c
 
